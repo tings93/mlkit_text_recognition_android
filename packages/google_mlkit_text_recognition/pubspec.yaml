@@ -11,8 +11,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  google_mlkit_commons: 
-    path: ../google_mlkit_commons
+  google_mlkit_commons:
+    git:
+      url: https://github.com/tings93/mlkit_text_recognition_android.git
+      path: packages/google_mlkit_commons
+      ref: "0.15.0"
 
 
 dev_dependencies:
